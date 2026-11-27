@@ -179,7 +179,10 @@ img { max-width: 100%; }
   .section-intro { margin-top: 15px; font-size: 13px; }
   .about-layout { grid-template-columns: 1fr; gap: 23px; }
   .about-copy > p { font-size: 14px; }
-  .quick-facts { grid-template-columns: .7fr .9fr 1.6fr; gap: 8px; }
+  .quick-facts { grid-template-columns: minmax(0, 1fr); gap: 0; }
+  .quick-facts > div { display: grid; grid-template-columns: 105px minmax(0, 1fr); align-items: start; column-gap: 12px; min-width: 0; padding: 12px 0; border-bottom: 1px solid #d8cec6; }
+  .quick-facts > div:last-child { border-bottom: 0; }
+  .quick-facts dt { margin-bottom: 0; }
   .quick-facts dd { font-family: var(--sans); font-size: 12px; line-height: 1.45; letter-spacing: -.02em; }
   .skills-list { grid-template-columns: 1fr; }
   .skills-list > div { min-height: auto; padding: 17px 19px; }
